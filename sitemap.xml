@@ -20,7 +20,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://eventech.cloud/work-cuedelta.png</image:loc>
+      <image:loc>https://eventech.cloud/4-work-cuedelta.png</image:loc>
       <image:title>Cuedelta product preview</image:title>
       <image:caption>A Today view with decisions for an event team to approve.</image:caption>
     </image:image>
@@ -45,13 +45,6 @@
     <lastmod>2026-08-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-  </url>
-
-  <url>
-    <loc>https://eventech.cloud/insights/</loc>
-    <lastmod>2026-08-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
   </url>
 
   <url>
@@ -103,4 +96,9 @@
     <priority>0.3</priority>
   </url>
 
+  <url><loc>https://eventech.cloud/blog/</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://eventech.cloud/blog/ai-events-briefing-december-2026.html</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://eventech.cloud/blog/jifflenow-ai-meeting-insights-december-release.html</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://eventech.cloud/blog/bizzabo-sponsor-roi-ai-matchmaking.html</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://eventech.cloud/blog/bizzabo-agentic-events-human-approval.html</loc><lastmod>2026-12-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
