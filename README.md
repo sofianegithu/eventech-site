@@ -44,6 +44,9 @@ The IndexNow key file is hosted at `https://eventech.cloud/indexnow-<KEY>.txt`. 
 ```
 eventech-site/
 ├── index.html                                 # home page
+├── work.html                                  # selected work (event + creative tech)
+├── cuedelta-case-study.html                   # Cuedelta case study
+├── work-cuedelta.webp / .png                  # case study image (png = social/OG)
 ├── about.html                                 # about + founder
 ├── press.html                                 # press kit / brand assets
 ├── terms.html                                 # terms & conditions
