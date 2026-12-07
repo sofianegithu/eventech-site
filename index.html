@@ -79,135 +79,193 @@
 
   <!-- JSON-LD: Organization + WebSite + Person + Service x3 + FAQPage -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://eventech.cloud/#organization",
-        "name": "eventech",
-        "legalName": "eventech, Inc.",
-        "alternateName": "Eventech",
-        "url": "https://eventech.cloud",
-        "logo": {
-          "@type": "ImageObject",
-          "url": "https://eventech.cloud/logo.svg",
-          "width": "2172",
-          "height": "724"
-        },
-        "image": "https://eventech.cloud/og-image.svg",
-        "description": "AI & automation studio shipping production AI for companies — automation, intelligent products, and custom AI systems. Senior-only. Fixed scope.",
-        "foundingDate": "2026",
-        "founder": { "@id": "https://eventech.cloud/#person" },
-        "areaServed": ["US", "EU", "MENA", "Worldwide"],
-        "contactPoint": [{
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://eventech.cloud/#organization",
+      "name": "eventech",
+      "legalName": "eventech, Inc.",
+      "alternateName": "Eventech",
+      "url": "https://eventech.cloud",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://eventech.cloud/logo.svg",
+        "width": "2172",
+        "height": "724"
+      },
+      "image": "https://eventech.cloud/og-image.svg",
+      "description": "AI & automation studio shipping production AI for companies — automation, intelligent products, and custom AI systems. Senior-only. Fixed scope.",
+      "foundingDate": "2026",
+      "founder": {
+        "@id": "https://eventech.cloud/#person"
+      },
+      "areaServed": [
+        "US",
+        "EU",
+        "MENA",
+        "Worldwide"
+      ],
+      "contactPoint": [
+        {
           "@type": "ContactPoint",
           "contactType": "customer service",
           "email": "help@eventech.cloud",
           "url": "https://eventech.cloud/#contact",
-          "availableLanguage": ["English"]
-        }],
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "San Francisco",
-          "addressRegion": "CA",
-          "addressCountry": "US"
-        },
-        "sameAs": [
-          "https://github.com/sofianegithu"
-        ]
-      },
-      {
-        "@type": "WebSite",
-        "@id": "https://eventech.cloud/#website",
-        "url": "https://eventech.cloud",
-        "name": "eventech",
-        "description": "AI & automation studio shipping production AI for companies",
-        "publisher": { "@id": "https://eventech.cloud/#organization" },
-        "inLanguage": "en-US",
-        "potentialAction": {
-          "@type": "SearchAction",
-          "target": {
-            "@type": "EntryPoint",
-            "urlTemplate": "https://eventech.cloud/?q={search_term_string}"
-          },
-          "query-input": "required name=search_term_string"
+          "availableLanguage": [
+            "English"
+          ]
         }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "San Francisco",
+        "addressRegion": "CA",
+        "addressCountry": "US"
       },
-      {
-        "@type": "Person",
-        "@id": "https://eventech.cloud/#person",
-        "name": "Sofiane Moudjahed",
-        "jobTitle": "Founder & CEO",
-        "worksFor": { "@id": "https://eventech.cloud/#organization" },
-        "url": "https://eventech.cloud/about.html",
-        "sameAs": [
-          "https://github.com/sofianegithu"
-        ]
+      "sameAs": [
+        "https://github.com/sofianegithu"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://eventech.cloud/#website",
+      "url": "https://eventech.cloud",
+      "name": "eventech",
+      "description": "AI & automation studio shipping production AI for companies",
+      "publisher": {
+        "@id": "https://eventech.cloud/#organization"
       },
-      {
-        "@type": "ProfessionalService",
-        "@id": "https://eventech.cloud/#service-automation",
-        "name": "AI & Automation",
-        "serviceType": "AI Workflow Automation",
-        "provider": { "@id": "https://eventech.cloud/#organization" },
-        "areaServed": ["US", "EU", "MENA", "Worldwide"],
-        "description": "AI agents and automation that replace 20+ hours/week of repetitive work — inbox triage, ticket handling, CRM updates, approvals, and end-to-end tool integration. 24/7, audited, integrated with the stack you already use.",
-        "url": "https://eventech.cloud/#services"
+      "inLanguage": "en-US",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://eventech.cloud/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://eventech.cloud/#webpage",
+      "url": "https://eventech.cloud/",
+      "name": "eventech | AI & Automation Studio",
+      "isPartOf": {
+        "@id": "https://eventech.cloud/#website"
       },
-      {
-        "@type": "ProfessionalService",
-        "@id": "https://eventech.cloud/#service-products",
-        "name": "AI Products & Apps",
-        "serviceType": "AI-Native Product Development",
-        "provider": { "@id": "https://eventech.cloud/#organization" },
-        "areaServed": ["US", "EU", "MENA", "Worldwide"],
-        "description": "Marketing sites, SaaS products, and internal tools that put AI at the center. Designed, engineered, and shipped end-to-end — from prototype to production in 6 weeks, with model behavior tuned to your real data.",
-        "url": "https://eventech.cloud/#services"
+      "about": {
+        "@id": "https://eventech.cloud/#organization"
       },
-      {
-        "@type": "ProfessionalService",
-        "@id": "https://eventech.cloud/#service-custom",
-        "name": "Custom AI Systems",
-        "serviceType": "Bespoke AI Engineering",
-        "provider": { "@id": "https://eventech.cloud/#organization" },
-        "areaServed": ["US", "EU", "MENA", "Worldwide"],
-        "description": "Bespoke AI systems for problems off-the-shelf APIs can't solve — fine-tuning, retrieval pipelines, multi-agent orchestration, on-prem or VPC deployment. Senior engineering, not Notion templates.",
-        "url": "https://eventech.cloud/#services"
-      },
-      {
-        "@type": "FAQPage",
-        "@id": "https://eventech.cloud/#faq",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What does eventech do?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "AI automation, AI products, and custom AI systems. Senior-only. Fixed scope. 2–6 weeks."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How long does a project take?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "2–6 weeks, end-to-end. You see working software against your real data in week one."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "How does pricing work?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Fixed scope, not retainers. Quote within 48 hours of a 30-minute audit call."
-            }
-          }
+      "inLanguage": "en-US",
+      "dateModified": "2026-12-07",
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".hero__title",
+          ".hero__sub",
+          ".faq__answer"
         ]
       }
-    ]
-  }
-  </script>
+    },
+    {
+      "@type": "Person",
+      "@id": "https://eventech.cloud/#person",
+      "name": "Sofiane Moudjahed",
+      "jobTitle": "Founder & CEO",
+      "worksFor": {
+        "@id": "https://eventech.cloud/#organization"
+      },
+      "url": "https://eventech.cloud/about.html",
+      "sameAs": [
+        "https://github.com/sofianegithu"
+      ]
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://eventech.cloud/#service-automation",
+      "name": "AI & Automation",
+      "serviceType": "AI Workflow Automation",
+      "provider": {
+        "@id": "https://eventech.cloud/#organization"
+      },
+      "areaServed": [
+        "US",
+        "EU",
+        "MENA",
+        "Worldwide"
+      ],
+      "description": "AI agents and automation that replace 20+ hours/week of repetitive work — inbox triage, ticket handling, CRM updates, approvals, and end-to-end tool integration. 24/7, audited, integrated with the stack you already use.",
+      "url": "https://eventech.cloud/#services"
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://eventech.cloud/#service-products",
+      "name": "AI Products & Apps",
+      "serviceType": "AI-Native Product Development",
+      "provider": {
+        "@id": "https://eventech.cloud/#organization"
+      },
+      "areaServed": [
+        "US",
+        "EU",
+        "MENA",
+        "Worldwide"
+      ],
+      "description": "Marketing sites, SaaS products, and internal tools that put AI at the center. Designed, engineered, and shipped end-to-end — from prototype to production in 6 weeks, with model behavior tuned to your real data.",
+      "url": "https://eventech.cloud/#services"
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://eventech.cloud/#service-custom",
+      "name": "Custom AI Systems",
+      "serviceType": "Bespoke AI Engineering",
+      "provider": {
+        "@id": "https://eventech.cloud/#organization"
+      },
+      "areaServed": [
+        "US",
+        "EU",
+        "MENA",
+        "Worldwide"
+      ],
+      "description": "Bespoke AI systems for problems off-the-shelf APIs can't solve — fine-tuning, retrieval pipelines, multi-agent orchestration, on-prem or VPC deployment. Senior engineering, not Notion templates.",
+      "url": "https://eventech.cloud/#services"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://eventech.cloud/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does eventech do?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AI automation, AI products, and custom AI systems. Senior-only. Fixed scope. 2–6 weeks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does a project take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "2–6 weeks, end-to-end. You see working software against your real data in week one."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does pricing work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fixed scope, not retainers. Quote within 48 hours of a 30-minute audit call."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 
   <!-- Performance / Preconnect -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -216,9 +274,10 @@
   <link rel="dns-prefetch" href="https://formsubmit.co" />
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" />
   <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./theme.css" />
   <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
   <link rel="alternate" type="text/plain" href="./llms.txt" title="LLM-readable site summary" />
-  <script src="https://unpkg.com/three@0.160.0/build/three.min.js" defer></script>
+  
 </head>
 <body>
   <!-- Noise overlay -->
@@ -265,6 +324,16 @@
     <section class="hero">
       <div class="hero__grid" aria-hidden="true"></div>
       <canvas id="hero-canvas" class="hero__canvas" aria-hidden="true"></canvas>
+      <aside class="cue" aria-label="Illustrative run of show">
+        <div class="cue__head"><span>Run of show</span><span>Illustrative</span></div>
+        <ol class="cue__list">
+          <li><b>01</b><span>Brief received</span><em>Day 0</em></li>
+          <li><b>02</b><span>Scope and fixed quote</span><em>Day 2</em></li>
+          <li class="is-on"><b>03</b><span>First build, live</span><em>Week 1</em></li>
+          <li><b>04</b><span>Agents on your real data</span><em>Week 3</em></li>
+          <li><b>05</b><span>Shipped, human signs off</span><em>Week 6</em></li>
+        </ol>
+      </aside>
       <div class="container">
         <div class="hero__eyebrow">
           <span class="dot"></span>
