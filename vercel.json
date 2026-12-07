@@ -1,6 +1,35 @@
 {
   "rewrites": [
-    { "source": "/work-cuedelta.webp", "destination": "/3-work-cuedelta.webp" },
-    { "source": "/work-cuedelta.png", "destination": "/4-work-cuedelta.png" }
+    {
+      "source": "/work-cuedelta.webp",
+      "destination": "/3-work-cuedelta.webp"
+    },
+    {
+      "source": "/work-cuedelta.png",
+      "destination": "/4-work-cuedelta.png"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/insights",
+      "destination": "/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/insights/index.html",
+      "destination": "/blog/",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/blog/feed.xml",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/rss+xml; charset=utf-8"
+        }
+      ]
+    }
   ]
 }

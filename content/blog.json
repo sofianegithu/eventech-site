@@ -1,0 +1,64 @@
+{
+  "updated": "2026-12-07",
+  "posts": [
+    {
+      "slug": "ai-events-briefing-december-2026",
+      "title": "AI is moving from event content to event operations.",
+      "description": "The December briefing: Cvent’s conversational reporting, Jifflenow’s planned AI meeting follow-ups, and Bizzabo’s shift toward sponsor outcomes and approval-led agents.",
+      "category": "Industry news",
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
+      "art": "orbit",
+      "label": "THE DECEMBER BRIEFING",
+      "sources": [
+        {"publisher": "Cvent Product News", "title": "Spotlight: Get Instant Answers to Your Event Questions with Cvent Assistant", "date": "2026-11-26", "url": "https://release.cvent.com/eventmanagement/announcements/spotlight-get-instant-answers-to-your-event-questions-with-cvent-assistant"},
+        {"publisher": "Cvent Product News", "title": "Trade Show Solutions Releases for December 16, 2026", "date": "2026-12-01", "url": "https://release.cvent.com/eventmanagement/announcements/trade-show-solutions-releases-for-december-16-2026"},
+        {"publisher": "Bizzabo", "title": "Bizzabo launches Sponsor ROI", "date": "2026-11-03", "url": "https://www.bizzabo.com/blog/bizzabo-launches-sponsor-roi-to-help-event-teams-prove-sponsor-value-and-grow-sponsorship-revenue"},
+        {"publisher": "Bizzabo", "title": "Bizzabo Reveals Its Agentic Operating System for Events", "date": "2026-10-12", "url": "https://www.bizzabo.com/blog/bizzabo-reveals-its-agentic-operating-system-for-events"}
+      ]
+    },
+    {
+      "slug": "jifflenow-ai-meeting-insights-december-release",
+      "title": "After the meeting, who does what? Jifflenow’s next AI step.",
+      "description": "Cvent has scheduled AI Meeting Insights for its December 16 release window. Here’s what the announcement says—and what event teams should test before relying on automated follow-up.",
+      "category": "Product updates",
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
+      "art": "flow",
+      "label": "MEETINGS → MOMENTUM",
+      "sources": [
+        {"publisher": "Cvent Product News", "title": "Trade Show Solutions Releases for December 16, 2026", "date": "2026-12-01", "url": "https://release.cvent.com/eventmanagement/announcements/trade-show-solutions-releases-for-december-16-2026"}
+      ]
+    },
+    {
+      "slug": "bizzabo-sponsor-roi-ai-matchmaking",
+      "title": "AI matchmaking is becoming a sponsor revenue conversation.",
+      "description": "Bizzabo’s Sponsor ROI launch connects AI-powered ideal-customer matching with meetings, lead retrieval, CRM sync, and reporting. The important question is what happens after the match.",
+      "category": "Analysis",
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
+      "art": "match",
+      "label": "CONNECTIONS THAT COUNT",
+      "sources": [
+        {"publisher": "Bizzabo", "title": "Bizzabo launches Sponsor ROI to help event teams prove sponsor value and grow sponsorship revenue", "date": "2026-11-03", "url": "https://www.bizzabo.com/blog/bizzabo-launches-sponsor-roi-to-help-event-teams-prove-sponsor-value-and-grow-sponsorship-revenue"}
+      ]
+    },
+    {
+      "slug": "bizzabo-agentic-events-human-approval",
+      "title": "The next event agent needs an approval button.",
+      "description": "Bizzabo’s agentic event platform announcement puts human approval at the centre. What that means for event teams preparing for the stated early-2027 rollout.",
+      "category": "Analysis",
+      "published": "2026-12-07",
+      "updated": "2026-12-07",
+      "art": "grid",
+      "label": "AUTOMATION, WITH INTENTION",
+      "sources": [
+        {"publisher": "Bizzabo", "title": "Bizzabo Reveals Its Agentic Operating System for Events", "date": "2026-10-12", "url": "https://www.bizzabo.com/blog/bizzabo-reveals-its-agentic-operating-system-for-events"}
+      ]
+    }
+  ],
+  "archive": [
+    {"title": "RAG vs fine-tuning: when to use each", "description": "The engineering framework behind grounded, useful AI systems. From the Eventech technical archive.", "category": "Engineering", "url": "/insights/rag-vs-fine-tuning.html", "label": "FROM THE TECHNICAL ARCHIVE", "art": "grid"},
+    {"title": "Why we built Eventech", "description": "A small studio, a different way of working, and a commitment to getting useful AI into production.", "category": "Studio", "url": "/insights/why-we-built-eventech.html", "label": "A NOTE FROM THE STUDIO", "art": "orbit"}
+  ]
+}

@@ -38,3 +38,7 @@ coverage/
 .nyc_output/
 
 .vercel
+
+# Python validation/generation caches
+__pycache__/
+*.py[cod]
