@@ -32,6 +32,11 @@ Custom retrieval systems, fine-tuning workflows, multi-agent orchestration, and
 private/VPC deployments.
 https://eventech.cloud/services/custom-ai-systems.html
 
+## Work
+
+- Selected work (event technology and creative technology): https://eventech.cloud/work.html
+- Cuedelta, a digital production crew for event agencies (AI agents with shared project memory, human approval, open-core): https://eventech.cloud/cuedelta-case-study.html
+
 ## Insights (Articles)
 
 - RAG vs Fine-Tuning: When to Use Each (and When to Use Both)
@@ -58,6 +63,7 @@ Sofiane Moudjahed — Founder & CEO
 ## Important Pages
 
 - Home: https://eventech.cloud/
+- Work: https://eventech.cloud/work.html
 - About: https://eventech.cloud/about.html
 - Insights: https://eventech.cloud/insights/
 - Press: https://eventech.cloud/press.html
