@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/work-cuedelta.webp", "destination": "/3-work-cuedelta.webp" },
+    { "source": "/work-cuedelta.png", "destination": "/4-work-cuedelta.png" }
+  ]
+}
