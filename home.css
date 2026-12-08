@@ -324,6 +324,7 @@
   color: var(--hp-faint);
   margin: 0 0 10px;
   line-height: 1.35;
+  min-height: 15px;
 }
 
 .site-page .hp-card h3 {
@@ -761,7 +762,8 @@
   border: 1px solid var(--hp-line);
 }
 
-.site-page .journal-page .s-container,
+.site-page.journal-page .s-container,
+.site-page .j-home .s-container,
 .site-page .journal-page .hp-shell {
   max-width: var(--hp-max);
   padding: 0 var(--hp-px);
@@ -780,6 +782,37 @@
 .site-page .j-card {
   border-color: var(--hp-line);
   background: var(--hp-surface);
+}
+
+.site-page.journal-page .j-featured {
+  gap: 0;
+  border: 1px solid var(--hp-line);
+  border-radius: var(--hp-r);
+  overflow: hidden;
+}
+
+.site-page.journal-page .j-featured__visual {
+  min-width: 0;
+  overflow: hidden;
+}
+
+.site-page.journal-page .j-featured__body {
+  min-width: 0;
+  background: var(--hp-bg);
+  padding: 32px;
+}
+
+.site-page.journal-page .j-featured .j-art {
+  border-radius: 0;
+  height: 100%;
+}
+
+.site-page.journal-page .j-grid {
+  margin-bottom: 48px;
+}
+
+.site-page.journal-page .j-hero {
+  padding-top: 100px;
 }
 
 .site-page .s-text-link {
