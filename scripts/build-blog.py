@@ -139,7 +139,7 @@ def outputs():
         result[f'blog/{p["slug"]}.html'] = article(p)
     assert len({p["slug"] for p in POSTS}) == len(POSTS), "Duplicate slug"
     home = (ROOT / "index.html").read_text()
-    teaser = '<!-- BLOG:START -->\n<section class="s-section j-home" aria-labelledby="home-journal-title"><div class="s-container"><div class="j-stories__heading"><div><p class="s-eyebrow">04 / The Eventech Journal</p><h2 id="home-journal-title">A clearer view of what’s next.</h2></div><a class="s-text-link" href="/blog/">Explore the journal ↗</a></div><div class="j-grid">'+''.join(card(p,True) for p in POSTS[:3])+'</div></div></section>\n<!-- BLOG:END -->'
+    teaser = '<!-- BLOG:START -->\n<section class="s-section j-home" aria-labelledby="home-journal-title"><div class="s-container"><div class="j-stories__heading"><div><p class="hp-label">Journal</p><h2 id="home-journal-title">A clearer view of what’s next.</h2></div><a class="s-text-link" href="/blog/">Explore the journal ↗</a></div><div class="j-grid">'+''.join(card(p,True) for p in POSTS[:3])+'</div></div></section>\n<!-- BLOG:END -->'
     if '<!-- BLOG:START -->' in home:
         home = re.sub(r'<!-- BLOG:START -->.*?<!-- BLOG:END -->',lambda _:teaser,home,flags=re.S)
     else:
