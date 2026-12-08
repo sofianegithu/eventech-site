@@ -10,7 +10,7 @@ We build software for the events, entertainment, and creative industries.
 ## Products
 
 - CueDelta — AI production crew for event agencies: https://eventech.cloud/cuedelta-case-study.html
-- Briefen (formerly Procura) — AI procurement intelligence for event agencies
+- Quotano — AI procurement and quoting for event agencies
 - Dziriyat — Algerian sweets marketplace mobile app
 
 ## Contact

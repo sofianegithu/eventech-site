@@ -69,7 +69,7 @@ def page(title, description, path, main, schema, extra=""):
 <html lang="en"><head>
 <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>{escape(title)}</title><meta name="description" content="{escape(description, quote=True)}" />
-<meta name="theme-color" content="#f8f7f3" /><meta name="color-scheme" content="light" />
+<meta name="author" content="Eventech" /><meta name="theme-color" content="#fafafa" /><meta name="color-scheme" content="light" />
 <link rel="canonical" href="{ORIGIN}{path}" />
 <meta property="og:type" content="{'article' if path.endswith('.html') else 'website'}" />
 <meta property="og:title" content="{escape(title, quote=True)}" /><meta property="og:description" content="{escape(description, quote=True)}" />
@@ -78,11 +78,11 @@ def page(title, description, path, main, schema, extra=""):
 <meta name="twitter:card" content="summary_large_image" /><meta name="twitter:title" content="{escape(title, quote=True)}" />
 <meta name="twitter:description" content="{escape(description, quote=True)}" /><meta name="twitter:image" content="{ORIGIN}/og-image.svg" />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-<link rel="stylesheet" href="/styles.css" /><link rel="stylesheet" href="/theme.css" /><link rel="stylesheet" href="/blog/blog.css" />
+<link rel="stylesheet" href="/styles.css" /><link rel="stylesheet" href="/home.css" /><link rel="stylesheet" href="/blog/blog.css" />
 <link rel="alternate" type="application/rss+xml" title="Eventech Journal" href="/blog/feed.xml" />
 <link rel="preload" as="font" type="font/woff2" crossorigin href="/assets/fonts/inter-latin-400-normal.woff2" />
 {extra}<script type="application/ld+json">{jsonld}</script>
-</head><body class="studio-home journal-page"><a class="skip-link" href="#main">Skip to content</a>
+</head><body class="site-page journal-page">
 {HEADER}<main id="main">{main}</main>{FOOTER}<script src="/script.js" defer></script><script src="/blog/blog.js" defer></script>
 </body></html>
 '''
