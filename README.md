@@ -1,6 +1,6 @@
 # Eventech
 
-Marketing site for **Eventech** — a Silicon Valley AI & automation studio founded in 2026 by Sofiane Moudjahed.
+Marketing site for **Eventech** — a Dubai-based AI company for events, entertainment, and creative production.
 
 ## Stack
 
