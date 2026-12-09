@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Mockup — Gulf Signal</title>
+<style>
+@font-face{font-family:Inter;src:url(../../../assets/fonts/inter-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(../../../assets/fonts/inter-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{--sand:#f4f1ea;--white:#fff;--ink:#1c1917;--muted:#78716c;--line:#e7e5e4;--gold:#c9a227;--teal:#0d9488;--max:1120px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;font-size:12px;line-height:1.45;color:var(--ink);background:var(--sand)}
+a{color:inherit}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.pill-nav{margin:14px auto 0;max-width:fit-content;display:flex;align-items:center;gap:14px;padding:8px 14px;background:var(--white);border:1px solid var(--line);border-radius:999px;box-shadow:0 1px 0 var(--line)}
+.pill-nav .brand{display:flex;align-items:center;gap:8px;font-weight:600;font-size:13px}
+.pill-nav img{width:20px;height:20px;color:var(--ink)}
+.pill-nav a{font-size:12px;color:var(--muted)}.pill-nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;min-height:34px;padding:0 14px;border-radius:999px;font-size:12px;font-weight:500;border:1px solid var(--gold);color:var(--ink);background:transparent}
+.btn--dark{background:var(--ink);color:#fff;border-color:var(--ink)}
+.hero{padding:40px 0 32px;display:grid;grid-template-columns:1.05fr .95fr;gap:24px;align-items:stretch}
+.hero h1{font-size:28px;line-height:1.12;letter-spacing:-.03em;font-weight:600;max-width:16ch}
+.lead{margin-top:10px;color:var(--muted);font-size:13px;max-width:42ch}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.badges span{font-size:10px;padding:5px 10px;border:1px solid var(--line);border-radius:999px;background:var(--white)}
+.poster{background:var(--ink);color:#fff;border-radius:12px;padding:24px;position:relative;overflow:hidden}
+.poster::after{content:"";position:absolute;right:-20px;top:-20px;width:140px;height:140px;background:radial-gradient(circle,var(--gold) 0%,transparent 70%);opacity:.15}
+.poster p{font-size:11px;color:#a8a29e;text-transform:uppercase;letter-spacing:.1em}
+.poster ul{margin-top:16px;display:grid;gap:12px}
+.poster li{display:flex;justify-content:space-between;font-size:13px;border-bottom:1px solid #292524;padding-bottom:10px}
+.poster li span{color:var(--teal)}
+.strip{display:flex;gap:12px;padding:24px 0 36px;overflow-x:auto;scroll-snap-type:x mandatory}
+.card{flex:0 0 min(300px,85vw);scroll-snap-align:start;padding:20px;border-radius:10px;border:1px solid var(--line);background:var(--white);min-height:280px;display:flex;flex-direction:column}
+.card--sand{background:#ebe6db;border-top:3px solid var(--gold)}
+.card--teal{border-left:4px solid var(--teal)}
+.card--stone{background:#e7e5e4}
+.card .num{font-size:42px;font-weight:600;opacity:.12;line-height:1}
+.card h3{font-size:16px;margin:8px 0}
+.card p{color:var(--muted);font-size:12px;flex:1}
+.card a{margin-top:12px;font-size:12px;font-weight:500}
+.cta{background:var(--ink);color:#fff;padding:36px 0;margin-top:8px}
+.cta .wrap{text-align:center}
+.cta h2{font-size:20px;font-weight:600}
+.cta p{color:#a8a29e;margin-top:8px;font-size:13px}
+.cta a{display:inline-block;margin-top:16px;padding:10px 18px;border:1px solid var(--gold);border-radius:8px;color:#fff;font-size:12px}
+.footer{padding:28px 0 36px;font-size:11px;color:var(--muted);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.pill-nav .links-hide{display:none}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <div class="pill-nav">
+    <a class="brand" href="#"><img src="assets/mark.svg" alt=""/>Eventech</a>
+    <span class="links-hide"><a href="#products">Products</a> · <a href="#contact">Contact</a></span>
+    <a class="btn" href="#contact">Contact</a>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <h1>AI that ships in Dubai and beyond.</h1>
+      <p class="lead">Premium tools for events and hospitality operations, plus consumer experiences that feel local — CueDelta, Quotano, and Dziriyat on Google Play.</p>
+      <div class="badges"><span>CueDelta</span><span>Quotano</span><span>Dziriyat</span></div>
+      <p style="margin-top:18px"><a class="btn btn--dark" href="mailto:help@eventech.cloud">help@eventech.cloud</a></p>
+    </div>
+    <aside class="poster">
+      <p>Product stack</p>
+      <ul>
+        <li>Event production AI <span>→</span></li>
+        <li>Procurement &amp; quotes <span>→</span></li>
+        <li>Consumer sweets marketplace <span>→</span></li>
+      </ul>
+    </aside>
+  </section>
+  <section id="products">
+    <p style="font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:10px">Products</p>
+    <div class="strip">
+      <article class="card card--sand"><div class="num">01</div><h3>CueDelta</h3><p>Your AI production crew for agencies — timelines, vendors, approvals in one flow.</p><a href="#">Explore →</a></article>
+      <article class="card card--teal"><div class="num">02</div><h3>Quotano</h3><p>Procurement and quoting for hospitality teams — compare suppliers, ship quotes faster.</p><a href="#">Explore →</a></article>
+      <article class="card card--stone"><div class="num">03</div><h3>Dziriyat</h3><p>Algerian sweets marketplace app. Live on Google Play for discovery and ordering.</p><a href="https://play.google.com/store/apps/details?id=com.eventech.dziriyat">Google Play →</a></article>
+    </div>
+  </section>
+  <section class="cta" id="contact">
+    <span class="wrap">
+      <h2>Partner with Eventech</h2>
+      <p>Agencies, venues, and product teams — help@eventech.cloud</p>
+      <a href="mailto:help@eventech.cloud">Send a note</a>
+    </span>
+  </section>
+</main>
+<footer class="footer wrap"><span>© 2026 Eventech · Dubai</span><span>Mockup: Gulf Signal (v2 exploration)</span></footer>
+</body>
+</html>

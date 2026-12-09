@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Mockup — Obsidian Grid</title>
+<style>
+@font-face{font-family:Inter;src:url(../../../assets/fonts/inter-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(../../../assets/fonts/inter-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Inter;src:url(../../../assets/fonts/inter-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{--bg:#0a0a0b;--surface:#111113;--line:#27272a;--text:#fafafa;--muted:#71717a;--accent:#3b82f6;--max:1120px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;font-size:13px;line-height:1.4;color:var(--text);background:var(--bg);background-image:linear-gradient(#27272a33 1px,transparent 1px),linear-gradient(90deg,#27272a33 1px,transparent 1px);background-size:32px 32px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.nav{position:sticky;top:0;z-index:10;display:flex;align-items:center;justify-content:space-between;gap:16px;height:48px;border-bottom:1px solid var(--line);background:#0a0a0be6;backdrop-filter:blur(12px)}
+.brand{display:flex;align-items:center;gap:8px;font-weight:600;font-size:14px;letter-spacing:-.02em}
+.brand img{width:22px;height:22px}
+.links{display:flex;gap:20px;font-size:12px;color:var(--muted)}
+.links a:hover{color:var(--text)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:32px;padding:0 12px;border-radius:6px;font-size:12px;font-weight:500;border:1px solid transparent}
+.btn--fill{background:var(--accent);color:#fff;border-color:var(--accent)}
+.btn--ghost{border-color:#3f3f46;color:var(--text);background:transparent}
+.hero{padding:56px 0 40px;display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:start}
+.eyebrow{font-size:11px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase;margin-bottom:12px}
+h1{font-size:30px;line-height:1.1;letter-spacing:-.03em;font-weight:600;max-width:14ch}
+.lead{margin-top:12px;color:var(--muted);max-width:46ch;font-size:13px}
+.actions{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
+.panel{border:1px solid var(--line);border-radius:8px;background:var(--surface);padding:14px}
+.panel__title{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px}
+.rows{display:grid;gap:8px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:8px 10px;border:1px solid var(--line);border-radius:6px;font-size:11px}
+.row span:last-child{color:var(--muted)}
+.products{padding:36px 0;border-top:1px solid var(--line)}
+.products h2{font-size:16px;font-weight:600;margin-bottom:16px}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.col{padding:16px;border-right:1px solid var(--line);background:var(--surface)}
+.col:last-child{border-right:none}
+.idx{font-size:10px;color:var(--accent);margin-bottom:8px}
+.col h3{font-size:14px;margin-bottom:6px}
+.col p{font-size:11px;color:var(--muted);margin-bottom:10px}
+.col ul{font-size:11px;color:var(--muted);padding-left:14px}
+.col li{margin-bottom:4px}
+.chip{display:inline-block;font-size:10px;padding:3px 8px;border:1px solid var(--line);border-radius:999px;margin-top:8px}
+.cap{padding:32px 0;border-top:1px solid var(--line)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.tile{padding:14px;border:1px solid var(--line);border-radius:8px;background:var(--surface);font-size:11px;color:var(--muted)}
+.tile strong{display:block;color:var(--text);font-size:12px;margin-bottom:6px}
+.cta{padding:28px 0 48px;border-top:1px solid var(--line)}
+.cta-box{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding:20px;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+.footer{padding:24px 0 40px;border-top:1px solid var(--line);font-size:11px;color:var(--muted);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+@media(max-width:800px){.hero{grid-template-columns:1fr}.cols,.grid3{grid-template-columns:1fr}.col{border-right:none;border-bottom:1px solid var(--line)}.links{display:none}}
+</style>
+</head>
+<body>
+<header class="nav wrap">
+  <a class="brand" href="#"><img src="assets/mark.svg" alt=""/>Eventech</a>
+  <nav class="links"><a href="#products">Products</a><a href="#hospitality">Hospitality</a><a href="#contact">Contact</a></nav>
+  <a class="btn btn--fill" href="#contact">Talk to us</a>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <p class="eyebrow">Dubai · Events · Hospitality · Consumer</p>
+      <h1>AI for live operations and guest experiences.</h1>
+      <p class="lead">Eventech builds product-grade AI for agencies, venues, and consumer markets — production crews, procurement, and commerce on mobile.</p>
+      <div class="actions">
+        <a class="btn btn--fill" href="#contact">Email help@eventech.cloud</a>
+        <a class="btn btn--ghost" href="#products">View products</a>
+      </div>
+    </div>
+    <div class="panel" aria-hidden="true">
+      <p class="panel__title">CueDelta · operations signal</p>
+      <div class="rows">
+        <div class="row"><span>Run-of-show draft</span><span>Ready</span></div>
+        <div class="row"><span>Vendor approval</span><span>2 pending</span></div>
+        <div class="row"><span>Quotano quote pack</span><span>Sent</span></div>
+        <div class="row"><span>Dziriyat orders</span><span>+12% week</span></div>
+      </div>
+    </div>
+  </section>
+  <section class="products" id="products">
+    <h2>Products</h2>
+    <div class="cols">
+      <div class="col"><p class="idx">01</p><h3>CueDelta</h3><p>AI production crew for event agencies — prep, approvals, timelines.</p><ul><li>Human-in-the-loop</li><li>Shared project memory</li></ul></div>
+      <div class="col"><p class="idx">02</p><h3>Quotano</h3><p>Procurement and quoting intelligence for hospitality and agency sourcing.</p><ul><li>Vendor compare</li><li>Brief → quote</li></ul></div>
+      <div class="col"><p class="idx">03</p><h3>Dziriyat</h3><p>Consumer marketplace for Algerian sweets — discovery and ordering.</p><ul><li>iOS &amp; Android</li></ul><span class="chip">Google Play</span></div>
+    </div>
+  </section>
+  <section class="cap" id="hospitality">
+    <p class="eyebrow">Capabilities</p>
+    <div class="grid3">
+      <div class="tile"><strong>Event production</strong> Coordination workflows for agencies and live programs.</div>
+      <div class="tile"><strong>Hospitality procurement</strong> Faster quoting across F&amp;B, AV, and venue vendors.</div>
+      <div class="tile"><strong>Consumer apps</strong> Mobile commerce with regional catalogues and fulfilment.</div>
+    </div>
+  </section>
+  <section class="cta" id="contact">
+    <div class="cta-box">
+      <div><strong style="font-size:15px">Start a scoped conversation</strong><p style="color:var(--muted);margin-top:6px">help@eventech.cloud · reply within one business day</p></div>
+      <a class="btn btn--fill" href="mailto:help@eventech.cloud">Contact Eventech</a>
+    </div>
+  </section>
+</main>
+<footer class="footer wrap"><span>© 2026 Eventech · Dubai</span><span>Mockup: Obsidian Grid (v2 exploration)</span></footer>
+</body>
+</html>
