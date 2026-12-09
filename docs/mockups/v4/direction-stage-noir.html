@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Mockup v4 — Stage Noir (dark cinematic)</title>
+<style>
+@font-face{font-family:Inter;src:url(../../../assets/fonts/inter-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(../../../assets/fonts/inter-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Inter;src:url(../../../assets/fonts/inter-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{--bg:#040405;--panel:#0a0a0f;--line:#23232c;--text:#fafafa;--muted:#9ca3af;--accent:#f97316;--accent-dim:#ea580c;--violet:#818cf8;--max:1320px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{font-size:14px;scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;line-height:1.45;color:var(--text);background:var(--bg);overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.shell{max-width:var(--max);margin:0 auto;padding:0 32px}
+.nav{position:sticky;top:0;z-index:60;border-bottom:1px solid #ffffff10;background:#040405d9;backdrop-filter:blur(18px)}
+.nav__row{display:flex;align-items:center;justify-content:space-between;height:58px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:14px;letter-spacing:-.02em;flex-shrink:0}
+.brand img{width:28px;height:28px}
+.nav__links{display:flex;flex-wrap:wrap;gap:18px;font-size:12px;color:var(--muted)}
+.nav__links a:hover{color:var(--text)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:0 18px;border-radius:9px;font-size:12px;font-weight:500;border:1px solid transparent;white-space:nowrap}
+.btn--primary{background:#fff;color:#0a0a0a;border-color:#fff}
+.btn--primary:hover{background:#f4f4f5}
+.btn--ghost{border-color:#3f3f46;color:var(--text);background:#ffffff0a}
+.eyebrow{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--accent)}
+.section{padding:72px 0}
+.section h2{font-size:clamp(26px,3.2vw,42px);letter-spacing:-.035em;font-weight:600;line-height:1.08}
+.section .lead{margin-top:14px;color:var(--muted);font-size:14px;max-width:58ch;line-height:1.55}
+.hero{position:relative;padding:64px 0 0;overflow:hidden}
+.hero__bg{position:relative;border-radius:0 0 20px 20px;overflow:hidden;min-height:520px;border:1px solid #ffffff12;background:#0a0a0f}
+.hero__photo{position:absolute;inset:0;background:url("assets/hero-stage-dark.jpg") center/cover no-repeat;transform:scale(1.02)}
+.hero__photo::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,#040405ee 0%,#04040599 42%,#04040555 70%,#040405cc 100%)}
+.hero__beams{position:absolute;inset:0;pointer-events:none;background:
+radial-gradient(ellipse 45% 55% at 78% 35%,#f9731640,transparent 55%),
+radial-gradient(ellipse 35% 40% at 62% 70%,#818cf828,transparent 50%),
+linear-gradient(115deg,transparent 45%,#ffffff08 48%,transparent 52%)}
+.hero__inner{position:relative;z-index:2;padding:72px 32px 96px;max-width:var(--max);margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr);gap:32px;align-items:end;max-width:720px}
+.hero__copy{max-width:560px}
+.hero .loc{display:inline-flex;align-items:center;gap:8px;font-size:11px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase;margin-bottom:16px}
+.hero .loc::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px var(--accent)}
+.hero h1{font-size:clamp(38px,4.6vw,62px);line-height:1.02;letter-spacing:-.045em;font-weight:600;margin-top:12px}
+.hero .sub{margin-top:18px;font-size:15px;color:#d4d4d8;max-width:46ch;line-height:1.55}
+.hero .cta{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.hero .note{margin-top:14px;font-size:11px;color:var(--muted)}
+.strip{border-block:1px solid var(--line);background:#07070b;padding:18px 0}
+.strip__row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px}
+.strip__label{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+.strip__logos{display:flex;flex-wrap:wrap;gap:20px 32px;font-size:12px;color:#e4e4e7;font-weight:500}
+.strip__logos span{opacity:.85}
+.services__grid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:40px}
+.svc{grid-column:span 2;padding:24px 22px;border-radius:16px;border:1px solid var(--line);background:linear-gradient(165deg,#111118,#0a0a0f);min-height:168px}
+.svc--wide{grid-column:span 3}
+.svc__icon{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;font-size:14px;margin-bottom:14px;background:#ffffff0c;border:1px solid #ffffff14}
+.svc h3{font-size:15px;font-weight:600;letter-spacing:-.02em;margin-bottom:8px}
+.svc p{font-size:12px;color:var(--muted);line-height:1.5}
+.cases{margin-top:36px;display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.case{padding:20px 16px;border-radius:14px;border:1px solid var(--line);background:var(--panel);min-height:140px;display:flex;flex-direction:column;justify-content:space-between}
+.case strong{font-size:13px;font-weight:600;line-height:1.35}
+.case span{font-size:11px;color:var(--muted);margin-top:10px;line-height:1.45}
+.ind__grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:36px}
+.ind{min-height:200px;border-radius:16px;padding:22px;border:1px solid var(--line);display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden}
+.ind::before{content:"";position:absolute;inset:0;opacity:.9}
+.ind--a::before{background:linear-gradient(160deg,#1c1917,#0c0a09),radial-gradient(circle at 80% 15%,#f9731633,transparent 55%)}
+.ind--b::before{background:linear-gradient(160deg,#0c4a6e,#082f49),radial-gradient(circle at 20% 80%,#38bdf833,transparent 50%)}
+.ind--c::before{background:linear-gradient(160deg,#312e81,#1e1b4b),radial-gradient(circle at 70% 30%,#a78bfa33,transparent 55%)}
+.ind--d::before{background:linear-gradient(160deg,#14532d,#052e16),radial-gradient(circle at 50% 50%,#4ade8033,transparent 50%)}
+.ind *{position:relative;z-index:1}
+.ind em{font-size:10px;text-transform:uppercase;letter-spacing:.12em;color:#ffffffaa;font-style:normal}
+.ind h4{font-size:17px;margin-top:8px;font-weight:600}
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:40px;counter-reset:step}
+.step{padding:24px 20px;border-radius:16px;border:1px solid var(--line);background:#0c0c12;position:relative}
+.step::before{counter-increment:step;content:counter(step,decimal-leading-zero);display:block;font-size:11px;color:var(--accent);font-weight:600;margin-bottom:12px;letter-spacing:.08em}
+.step h4{font-size:15px;font-weight:600;margin-bottom:8px}
+.step p{font-size:12px;color:var(--muted);line-height:1.5}
+.why{display:grid;grid-template-columns:1.2fr 1fr;gap:12px;margin-top:36px}
+.why__main{padding:28px;border-radius:16px;border:1px solid var(--line);background:linear-gradient(135deg,#18181f,#0c0c12)}
+.why__stack{display:flex;flex-direction:column;gap:12px}
+.why__card{padding:20px;border-radius:14px;border:1px solid var(--line);background:var(--panel)}
+.why__card h4{font-size:14px;font-weight:600;margin-bottom:6px}
+.why__card p{font-size:12px;color:var(--muted);line-height:1.5}
+.built{margin-top:48px;padding:22px 24px;border-radius:14px;border:1px dashed #3f3f46;background:#08080c;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
+.built__text{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+.built__chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:11px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);color:#d4d4d8;background:#111118}
+.chip small{display:block;font-size:10px;color:var(--muted);margin-top:2px}
+.cta-band{margin:56px 0 0;border-radius:20px;padding:52px 40px;background:linear-gradient(125deg,#1e1b4b 0%,#312e81 35%,#ea580c 100%);text-align:center;position:relative;overflow:hidden}
+.cta-band::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 50%,#ffffff18,transparent 50%);pointer-events:none}
+.cta-band h2{font-size:clamp(24px,3vw,34px);position:relative;letter-spacing:-.03em}
+.cta-band p{margin-top:12px;font-size:14px;color:#ffffffd4;position:relative;max-width:48ch;margin-inline:auto}
+.cta-band .btn{margin-top:22px;position:relative}
+.footer{border-top:1px solid var(--line);padding:48px 0 64px;font-size:12px;color:var(--muted);margin-top:56px}
+.footer__grid{display:grid;grid-template-columns:2fr repeat(3,1fr);gap:28px}
+.footer h5{color:var(--text);font-size:12px;font-weight:600;margin-bottom:12px}
+.footer a{display:block;padding:4px 0}
+.footer a:hover{color:var(--text)}
+.footer__tag{max-width:36ch;line-height:1.55;margin-top:10px}
+@media(max-width:1100px){
+.services__grid{grid-template-columns:1fr 1fr}.svc,.svc--wide{grid-column:span 1}
+.cases{grid-template-columns:1fr 1fr}.ind__grid{grid-template-columns:1fr 1fr}.process{grid-template-columns:1fr 1fr}.why{grid-template-columns:1fr}
+.hero__inner{max-width:none;padding:48px 18px 64px}
+.nav__links{display:none}}
+@media(max-width:640px){
+.shell{padding:0 18px}.cases,.ind__grid,.process{grid-template-columns:1fr}.footer__grid{grid-template-columns:1fr 1fr}
+.hero__inner{padding:48px 18px 56px}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="shell nav__row">
+<a class="brand" href="#"><img src="assets/mark.svg" width="28" height="28" alt=""/>Eventech</a>
+<nav class="nav__links">
+<a href="#services">Services</a><a href="#solutions">Solutions</a><a href="#industries">Industries</a><a href="#approach">Approach</a><a href="#about">About</a><a href="#contact">Contact</a>
+</nav>
+<a class="btn btn--primary" href="mailto:help@eventech.cloud">Start a project</a>
+</div></header>
+
+<section class="hero" id="top">
+<div class="hero__bg">
+<div class="hero__photo" aria-hidden="true"></div>
+<div class="hero__beams" aria-hidden="true"></div>
+<div class="hero__inner">
+<div class="hero__copy">
+<p class="eyebrow">Technology &amp; AI for events</p>
+<p class="loc">Dubai, United Arab Emirates</p>
+<h1>We build AI and event technology that runs live experiences at scale.</h1>
+<p class="sub">Eventech partners with agencies, venues, and brands to design custom AI solutions, automation, and platforms—from run-of-show to guest journeys—without handing you a slide deck and walking away.</p>
+<div class="cta">
+<a class="btn btn--primary" href="mailto:help@eventech.cloud">Start a project</a>
+<a class="btn btn--ghost" href="#services">Explore services</a>
+</div>
+<p class="note">Typical engagements: discovery workshops, production pilots, multi-venue rollouts.</p>
+</div>
+</div>
+</div>
+</section>
+
+<div class="strip"><div class="shell strip__row">
+<span class="strip__label">Trusted by teams running</span>
+<div class="strip__logos">
+<span>International festivals</span><span>Hotel &amp; venue groups</span><span>Corporate activations</span><span>Agency production offices</span><span>UAE &amp; GCC programs</span>
+</div>
+</div></div>
+
+<section class="section shell" id="services">
+<p class="eyebrow">Services</p>
+<h2>AI engineering and event tech, end to end.</h2>
+<p class="lead">We combine event operations know-how with production-grade software—agents, apps, and platforms your team can run on show day.</p>
+<div class="services__grid">
+<article class="svc svc--wide">
+<div class="svc__icon">◎</div>
+<h3>AI agents &amp; automation for event ops</h3>
+<p>Workflow agents for briefing, vendor follow-up, run-of-show prep, and on-site coordination—with humans in control of every approval.</p>
+</article>
+<article class="svc">
+<div class="svc__icon">◇</div>
+<h3>Custom AI applications</h3>
+<p>Purpose-built tools for your brand, venue stack, or agency playbook—integrated with the systems you already use.</p>
+</article>
+<article class="svc">
+<div class="svc__icon">▣</div>
+<h3>Event-tech platforms</h3>
+<p>Registration, ticketing, check-in, live experiences, and staff tooling designed for peak load and real venues.</p>
+</article>
+<article class="svc">
+<div class="svc__icon">◈</div>
+<h3>Data &amp; analytics</h3>
+<p>Unified event data pipelines, live dashboards, and post-event insight so leadership sees ROI—not spreadsheets.</p>
+</article>
+<article class="svc svc--wide">
+<div class="svc__icon">◐</div>
+<h3>AI consulting &amp; strategy</h3>
+<p>Roadmaps, vendor selection, governance, and pilot design so AI investments map to measurable event outcomes.</p>
+</article>
+</div>
+</section>
+
+<section class="section shell" id="solutions" style="padding-top:32px;border-top:1px solid var(--line)">
+<p class="eyebrow">Solutions</p>
+<h2>Where we deliver impact across the event lifecycle.</h2>
+<p class="lead">Each engagement is scoped to your operating model—agency retainer, venue program, or brand-owned series.</p>
+<div class="cases">
+<div class="case"><strong>Planning &amp; run-of-show</strong><span>Timelines, cues, approvals, and production memory that stay in sync as the show changes.</span></div>
+<div class="case"><strong>Procurement &amp; quoting</strong><span>Faster RFQs, comparable bids, and audit trails for agencies and in-house production teams.</span></div>
+<div class="case"><strong>Guest experience &amp; personalisation</strong><span>Segmentation, recommendations, and on-site touchpoints tuned to audience and venue context.</span></div>
+<div class="case"><strong>On-site operations</strong><span>Staff apps, incident workflows, and live comms when minutes matter on the floor.</span></div>
+<div class="case"><strong>Post-event insights</strong><span>Attendance, engagement, and commercial metrics packaged for clients and leadership.</span></div>
+</div>
+</section>
+
+<section class="section shell" id="industries">
+<p class="eyebrow">Industries</p>
+<h2>Built for the teams who own the room.</h2>
+<p class="lead">We speak agency, venue, and brand—because we’ve shipped software in all three environments.</p>
+<div class="ind__grid">
+<div class="ind ind--a"><em>Event agencies</em><h4>Production floors &amp; retained clients</h4></div>
+<div class="ind ind--b"><em>Venues &amp; hospitality</em><h4>Hotels, resorts &amp; mixed-use venues</h4></div>
+<div class="ind ind--c"><em>Organisers</em><h4>Festivals, conferences &amp; touring shows</h4></div>
+<div class="ind ind--d"><em>Brands</em><h4>Activations, launches &amp; sponsored programs</h4></div>
+</div>
+</section>
+
+<section class="section shell" id="approach" style="background:linear-gradient(180deg,#07070b,transparent)">
+<p class="eyebrow">Approach</p>
+<h2>Discover. Design. Build. Run.</h2>
+<p class="lead">A single thread from workshop to show day—with security and observability treated as features, not footnotes.</p>
+<div class="process">
+<div class="step"><h4>Discover</h4><p>Map workflows, stakeholders, and success metrics with your producers and technical owners.</p></div>
+<div class="step"><h4>Design</h4><p>Prototype journeys, data models, and agent guardrails before we write production code.</p></div>
+<div class="step"><h4>Build</h4><p>Ship in iterations with testing under load, venue constraints, and integration realities.</p></div>
+<div class="step"><h4>Run</h4><p>Support during live windows, iterate after each event, and hand off playbooks your team owns.</p></div>
+</div>
+</section>
+
+<section class="section shell" id="about">
+<p class="eyebrow">Why Eventech</p>
+<h2>Event fluency meets AI engineering.</h2>
+<p class="lead">We are a Dubai-based technology company focused on events—not a generic dev shop with a landing page.</p>
+<div class="why">
+<div class="why__main">
+<h3 style="font-size:18px;font-weight:600;letter-spacing:-.02em;margin-bottom:12px">Why clients work with us</h3>
+<ul style="list-style:none;font-size:13px;color:var(--muted);display:grid;gap:10px">
+<li><strong style="color:var(--text);font-weight:500">Events + AI in one team</strong> — Producers and engineers in the same sprint, not thrown over a wall.</li>
+<li><strong style="color:var(--text);font-weight:500">Dubai-based, globally shipped</strong> — Deep GCC context with delivery for international programs.</li>
+<li><strong style="color:var(--text);font-weight:500">Production-grade security</strong> — Access control, audit logs, data residency conversations early—not after go-live.</li>
+</ul>
+</div>
+<div class="why__stack">
+<div class="why__card"><h4>Operational realism</h4><p>We plan for bad Wi‑Fi, last-minute cue changes, and multi-vendor chaos—because that is show day.</p></div>
+<div class="why__card"><h4>Measurable outcomes</h4><p>Every build ties to timelines, cost, or guest metrics your stakeholders already care about.</p></div>
+</div>
+</div>
+<div class="built" id="built">
+<span class="built__text">Built by Eventech</span>
+<div class="built__chips">
+<span class="chip">CueDelta<small>Agency production AI</small></span>
+<span class="chip">Quotano<small>Procurement intelligence</small></span>
+<span class="chip">Dziriyat<small>Consumer app · Android on Google Play</small></span>
+</div>
+</div>
+</section>
+
+<section class="shell" id="contact">
+<div class="cta-band">
+<h2>Tell us about your next show.</h2>
+<p>Share your timeline, venues, and what “success” looks like—we’ll respond from help@eventech.cloud with next steps.</p>
+<a class="btn btn--primary" href="mailto:help@eventech.cloud?subject=Start%20a%20project">Start a project</a>
+</div>
+</section>
+
+<footer class="footer"><div class="shell footer__grid">
+<div>
+<a class="brand" href="#"><img src="assets/mark.svg" width="24" height="24" alt=""/>Eventech</a>
+<p class="footer__tag">Dubai technology &amp; AI company building custom solutions and event-tech platforms for agencies, venues, organisers, and brands.</p>
+</div>
+<div><h5>Company</h5><a href="#services">Services</a><a href="#approach">Approach</a><a href="#about">About</a></div>
+<div><h5>Work</h5><a href="#solutions">Solutions</a><a href="#industries">Industries</a><a href="#built">Built by Eventech</a></div>
+<div><h5>Contact</h5><a href="mailto:help@eventech.cloud">help@eventech.cloud</a><a href="#contact">Start a project</a></div>
+</div>
+<p style="margin-top:32px;font-size:11px;color:#6b7280">Mockup v4 · Not production · eventech.cloud</p>
+</footer>
+</body>
+</html>
