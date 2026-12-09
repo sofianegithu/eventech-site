@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Mockup v3 — Gulf Horizon (light luxury)</title>
+<style>
+@font-face{font-family:Inter;src:url(../../../assets/fonts/inter-latin-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:Inter;src:url(../../../assets/fonts/inter-latin-600-normal.woff2) format("woff2");font-weight:600}
+:root{--sand:#f6f3ec;--white:#fff;--ink:#0f172a;--muted:#64748b;--line:#e2e8f0;--teal:#0f766e;--gold:#b45309;--max:1320px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{font-size:14px}
+body{font-family:Inter,system-ui,sans-serif;line-height:1.45;color:var(--ink);background:var(--sand)}
+.shell{max-width:var(--max);margin:0 auto;padding:0 32px}
+.nav{background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:40}
+.nav__row{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:14px}
+.brand img{width:26px;height:26px;color:var(--ink)}
+.nav__links{display:flex;gap:20px;font-size:12px;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;min-height:38px;padding:0 18px;border-radius:10px;font-size:12px;font-weight:600;border:1px solid transparent}
+.btn--dark{background:var(--ink);color:#fff}
+.btn--outline{background:#fff;color:var(--ink);border-color:var(--line)}
+.hero-full{position:relative;min-height:560px;display:grid;align-items:end;overflow:hidden;background:
+linear-gradient(180deg,#0c4a6e88 0%,transparent 45%),
+linear-gradient(200deg,#f6f3ec 0%,#e0f2fe 35%,#fef3c7 70%,#f6f3ec 100%)}
+.hero-full::before{content:"";position:absolute;inset:0;background:
+radial-gradient(ellipse 80% 50% at 50% 100%,#0f766e44,transparent),
+url('data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400"%3E%3Cpath fill="%230f172a15" d="M0 320 L200 280 L400 300 L600 240 L800 260 L1000 200 L1200 220 L1200 400 L0 400Z"/%3E%3C/svg%3E') bottom/100% 40% no-repeat;pointer-events:none}
+.hero-full .shell{position:relative;padding:80px 32px 48px;display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:end;width:100%;max-width:var(--max)}
+.hero-full h1{font-size:clamp(34px,4vw,52px);letter-spacing:-.04em;line-height:1.06;font-weight:600}
+.hero-full .sub{margin-top:14px;font-size:14px;color:var(--muted);max-width:46ch}
+.hero-full .cta{margin-top:22px;display:flex;gap:10px;flex-wrap:wrap}
+.phones{background:var(--white);border-radius:20px;padding:14px;border:1px solid var(--line);box-shadow:0 32px 80px #0f172a22}
+.phones img{width:100%;border-radius:12px;display:block}
+.trust{background:var(--ink);color:#fff;padding:18px 0}
+.trust .shell{display:flex;flex-wrap:wrap;gap:24px;justify-content:center;font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.trust span{opacity:.7}.trust strong{opacity:1;color:#fef3c7}
+.section{padding:64px 0}
+.section h2{font-size:clamp(26px,3vw,38px);letter-spacing:-.03em;font-weight:600}
+.lead{margin-top:10px;color:var(--muted);font-size:14px;max-width:54ch}
+.showcase{margin-top:36px;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.card{border-radius:16px;border:1px solid var(--line);background:var(--white);overflow:hidden;box-shadow:0 12px 40px #0f172a0d}
+.card--lg{grid-column:span 2;display:grid;grid-template-columns:1fr 1.2fr;min-height:380px}
+.card--md{min-height:320px;display:flex;flex-direction:column}
+.card__copy{padding:28px;display:flex;flex-direction:column;justify-content:center}
+.card__tag{font-size:10px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--teal)}
+.card h3{font-size:20px;margin:8px 0;font-weight:600}
+.card p{font-size:13px;color:var(--muted)}
+.card img{width:100%;height:100%;object-fit:cover;min-height:200px}
+.card--stack img{object-fit:contain;object-position:center;padding:12px;background:#f8fafc}
+.bento{margin-top:36px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.b{padding:22px;border-radius:14px;border:1px solid var(--line);background:var(--white)}
+.b h4{font-size:13px;font-weight:600;margin-bottom:6px}
+.b p{font-size:12px;color:var(--muted)}
+.b--wide{grid-column:span 2;background:linear-gradient(135deg,#ecfeff,#fff)}
+.how{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:32px}
+.how div{padding:20px;border-radius:12px;background:var(--white);border:1px solid var(--line)}
+.how .n{color:var(--gold);font-weight:600;font-size:11px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:32px}
+.split .panel{border-radius:16px;padding:32px;color:#fff;min-height:240px;display:flex;flex-direction:column;justify-content:flex-end}
+.split .e{background:linear-gradient(145deg,#1e293b,#0f172a)}
+.split .h{background:linear-gradient(145deg,#134e4a,#042f2e)}
+.split .c{background:linear-gradient(145deg,#78350f,#451a03);grid-column:span 2}
+.cta{margin:56px 0;background:var(--white);border:1px solid var(--line);border-radius:20px;padding:48px;display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center;box-shadow:0 24px 60px #0f172a12}
+.footer{background:var(--ink);color:#94a3b8;padding:48px 0 56px;font-size:12px}
+.footer a{color:#e2e8f0;display:block;padding:4px 0}
+.footer .shell{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:24px}
+.footer h5{color:#fff;font-size:12px;margin-bottom:8px}
+@media(max-width:900px){
+.nav__links{display:none}.hero-full .shell,.showcase,.card--lg,.bento,.how,.split,.cta,.footer .shell{grid-template-columns:1fr}
+.card--lg,.card--md{grid-column:span 12}.b--wide{grid-column:span 1}.split .c{grid-column:span 1}
+.shell{padding:0 18px}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="shell nav__row">
+<a class="brand" href="#"><img src="assets/mark.svg" alt=""/>Eventech</a>
+<nav class="nav__links"><a href="#products">Products</a><a href="#platform">Platform</a><a href="#industries">Industries</a></nav>
+<a class="btn btn--dark" href="mailto:help@eventech.cloud">Contact</a>
+</div></header>
+
+<section class="hero-full">
+<div class="shell">
+<div>
+<p style="font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)">Dubai · Events · Hospitality · Consumer</p>
+<h1>AI products with Gulf craft and global scale.</h1>
+<p class="sub">Eventech ships CueDelta for production teams, Quotano for procurement, and Dziriyat for mobile shoppers — one company, three polished surfaces.</p>
+<div class="cta">
+<a class="btn btn--dark" href="mailto:help@eventech.cloud">help@eventech.cloud</a>
+<a class="btn btn--outline" href="#products">See the suite</a>
+</div>
+</div>
+<div class="phones" style="padding:0;background:transparent;border:none;box-shadow:none">
+<div style="border-radius:16px;border:1px solid var(--line);background:#0f172a;padding:8px 8px 0;box-shadow:0 40px 100px #0f172a33">
+<div style="height:28px;display:flex;align-items:center;gap:6px;padding:0 10px 8px"><span style="width:8px;height:8px;border-radius:50%;background:#ef4444"></span><span style="width:8px;height:8px;border-radius:50%;background:#eab308"></span><span style="width:8px;height:8px;border-radius:50%;background:#22c55e"></span><span style="font-size:10px;color:#94a3b8;margin-left:8px">CueDelta · Eventech</span></div>
+<img src="assets/cuedelta-dashboard.webp" alt="CueDelta dashboard" style="border-radius:10px 10px 0 0"/>
+</div></div>
+</div>
+</section>
+
+<div class="trust"><div class="shell">
+<span>Trusted focus</span> <strong>Event production</strong> <span>·</span> <strong>Hospitality sourcing</strong> <span>·</span> <strong>Consumer Android</strong> <span>·</span> <strong>Dubai HQ</strong>
+</div></div>
+
+<section class="section shell" id="products">
+<h2>Product showcase</h2>
+<p class="lead">Production interfaces for agencies, hospitality procurement teams, and Android shoppers.</p>
+<div class="showcase">
+<article class="card card--lg">
+<div class="card__copy">
+<p class="card__tag">CueDelta</p>
+<h3>The crew behind every event</h3>
+<p>From client brief to run-of-show — agents prepare work, humans approve, production stays on rails.</p>
+</div>
+<img src="assets/cuedelta-ui.png" alt="CueDelta hero interface"/>
+</article>
+<article class="card card--md card--stack">
+<div class="card__copy">
+<p class="card__tag">Quotano</p>
+<h3>Quote packs in minutes</h3>
+<p>Vendor matrices, AI briefs, exports for hospitality programs.</p>
+</div>
+<img src="assets/quotano-ui.png" alt="Quotano UI"/>
+</article>
+<article class="card card--md card--stack">
+<div class="card__copy">
+<p class="card__tag">Dziriyat</p>
+<h3>Sweets marketplace</h3>
+<p>Android app on Google Play — regional makers and home bakers.</p>
+<a href="https://play.google.com/store/apps/details?id=com.eventech.dziriyat" style="font-size:12px;font-weight:600;color:var(--teal);margin-top:8px">Google Play →</a>
+</div>
+<img src="assets/dziriyat-play.png" alt="Play Store listing" style="max-height:220px;object-fit:cover;object-position:left top"/>
+</article>
+</div>
+</section>
+
+<section class="section" id="platform" style="background:var(--white);border-block:1px solid var(--line)">
+<div class="shell">
+<h2>Platform bento</h2>
+<p class="lead">Dense capability tiles — compact type, filled width, no dead zones.</p>
+<div class="bento">
+<div class="b b--wide"><h4>Human-in-the-loop by default</h4><p>Client-facing outputs require explicit approval — built for regulated hospitality and brand-sensitive events.</p></div>
+<div class="b"><h4>Multi-currency quotes</h4><p>Gala and venue programs with line-item clarity.</p></div>
+<div class="b"><h4>Agent roles</h4><p>Creative, vendors, ROS, comms.</p></div>
+<div class="b"><h4>Android consumer</h4><p>Dziriyat — Google Play only.</p></div>
+<div class="b b--wide"><h4>Custom AI systems</h4><p>When a product lane needs extension, Eventech scopes fixed delivery — help@eventech.cloud</p></div>
+</div>
+<h2 style="margin-top:48px">How it works</h2>
+<div class="how">
+<div><p class="n">01</p><h4 style="font-size:14px;margin:6px 0">Discover</h4><p style="font-size:12px;color:var(--muted)">Map production or procurement workflow.</p></div>
+<div><p class="n">02</p><h4 style="font-size:14px;margin:6px 0">Design</h4><p style="font-size:12px;color:var(--muted)">UI on real tasks, real approvals.</p></div>
+<div><p class="n">03</p><h4 style="font-size:14px;margin:6px 0">Ship</h4><p style="font-size:12px;color:var(--muted)">Products in market, not pilots.</p></div>
+<div><p class="n">04</p><h4 style="font-size:14px;margin:6px 0">Support</h4><p style="font-size:12px;color:var(--muted)">Ongoing product + scoped builds.</p></div>
+</div>
+</div>
+</section>
+
+<section class="section shell" id="industries">
+<h2>Industries we serve</h2>
+<div class="split">
+<div class="panel e"><span style="font-size:11px;opacity:.8">Events</span><h4 style="font-size:20px;margin-top:8px">Agencies &amp; live programs</h4></div>
+<div class="panel h"><span style="font-size:11px;opacity:.8">Hospitality</span><h4 style="font-size:20px;margin-top:8px">Hotels, venues, F&amp;B</h4></div>
+<div class="panel c"><span style="font-size:11px;opacity:.8">Consumer</span><h4 style="font-size:20px;margin-top:8px">Mobile commerce — Dziriyat on Google Play (Android)</h4></div>
+</div>
+<div style="margin-top:24px;padding:24px;border-radius:14px;border:1px solid var(--line);background:var(--white);display:grid;grid-template-columns:repeat(3,1fr);gap:16px;text-align:center">
+<div><strong style="font-size:24px">CueDelta</strong><p style="font-size:12px;color:var(--muted)">Production AI</p></div>
+<div><strong style="font-size:24px">Quotano</strong><p style="font-size:12px;color:var(--muted)">Procurement AI</p></div>
+<div><strong style="font-size:24px">Dziriyat</strong><p style="font-size:12px;color:var(--muted)">Google Play app</p></div>
+</div>
+</section>
+
+<section class="shell">
+<div class="cta" id="contact">
+<div>
+<h2 style="font-size:28px">Work with Eventech</h2>
+<p style="margin-top:8px;color:var(--muted);font-size:14px">Partnerships, product access, and scoped engineering — Dubai team, global programs.</p>
+</div>
+<a class="btn btn--dark" href="mailto:help@eventech.cloud" style="justify-self:end">help@eventech.cloud</a>
+</div>
+</section>
+
+<footer class="footer"><div class="shell">
+<div><a class="brand" href="#" style="color:#fff"><img src="assets/mark.svg" alt=""/>Eventech</a><p style="margin-top:12px">AI for events, hospitality &amp; consumers.</p></div>
+<div><h5>Products</h5><a href="#">CueDelta</a><a href="#">Quotano</a><a href="https://play.google.com/store/apps/details?id=com.eventech.dziriyat">Dziriyat</a></div>
+<div><h5>Company</h5><a href="#">About</a><a href="#">Journal</a></div>
+<div><h5>Contact</h5><a href="mailto:help@eventech.cloud">help@eventech.cloud</a></div>
+</div>
+<p class="shell" style="margin-top:28px;font-size:11px;opacity:.6">Mockup v3 · Gulf Horizon · Not production</p></footer>
+</body>
+</html>
